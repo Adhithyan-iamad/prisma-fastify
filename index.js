@@ -22,3 +22,5 @@ app.listen(3000, (err, address) => {
     }
     app.log.info(`server listening on ${address}`)
 })
+
+module.exports = app;
